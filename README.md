@@ -1,73 +1,38 @@
-# Welcome to your Lovable project
+**PinPoint**
+Like a social compass for your events, this app helps you plan, organize, and coordinate gatherings with friends in real-time, making event management effortless and collaborative.
 
-## Project info
+**Overview**
 
-**URL**: https://lovable.dev/projects/628220bb-10d4-4960-b59b-867989ba4126
+This app provides a comprehensive suite of tools for social event planning and coordination:
 
-## How can I edit this code?
+Real-time Collaboration: Live updates and messaging for seamless event coordination with friends and attendees.
 
-There are several ways of editing your application.
+Event Management: Create, edit, and manage events with detailed information, location mapping, and participant tracking.
 
-**Use Lovable**
+Social Features: Friend connections, messaging, and group coordination to keep everyone in the loop.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/628220bb-10d4-4960-b59b-867989ba4126) and start prompting.
+Location Integration: Interactive maps and location services to help plan and navigate to events.
 
-Changes made via Lovable will be committed automatically to this repo.
+Responsive Design: Modern, mobile-first interface built with React and Tailwind CSS for optimal user experience across devices.
 
-**Use your preferred IDE**
+**Technologies**
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Languages: TypeScript, JavaScript
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Frontend: React, Vite, Tailwind CSS
 
-Follow these steps:
+Backend: Node.js, Express.js
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Libraries: react-router-dom, @tanstack/react-query, @radix-ui components, lucide-react, @supabase/supabase-js
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+APIs & Protocols: Supabase Auth, Supabase Real-time, Google Maps API
 
-# Step 3: Install the necessary dependencies.
-npm i
+Database: Supabase (PostgreSQL)
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+**Contact**
 
-**Edit a file directly in GitHub**
+If you have any questions, suggestions, or would like to contribute, feel free to reach out.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+**Demo**
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/628220bb-10d4-4960-b59b-867989ba4126) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+I will add a video to demonstrate shortly
